@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Beautiful scenery</title>
+  </head>
+  <body>
+    <div id="Infos">
+      <div id="backgroundRenderTime"></div>
+      <div id="foregroundRenderTime"></div>
+      <div id="windSettings"></div>
+    </div>
+    <div id="Instructions">
+      <div>Arrow up : more wind</div>
+      <div>Arrow down : less wind</div>
+      <div>Shift : change wind direction</div>
+    </div>
+    <canvas id="background"></canvas>
+    <canvas id="foreground"></canvas>
+
+    <!-- configs -->
+    <script type="text/javascript" src="scripts/configs/backgroundConfig.js"></script>
+    <script type="text/javascript" src="scripts/configs/foregroundConfig.js"></script>
+    <script type="text/javascript" src="scripts/configs/foregroundDecorationTemplates.js"></script>
+    <!-- helpers -->
+    <script type="text/javascript" src="scripts/helpers/coordinates.js"></script>
+    <script type="text/javascript" src="scripts/helpers/hslaColorHelper.js"></script>
+    <script type="text/javascript" src="scripts/helpers/randomizer.js"></script>
+    <script type="text/javascript" src="scripts/helpers/polygon.js"></script>
+    <script type="text/javascript" src="scripts/helpers/lenseShape.js"></script>
+    <script type="text/javascript" src="scripts/helpers/spawnHelper.js"></script>
+    <script type="text/javascript" src="scripts/helpers/svgHelper.js"></script>
+    <!-- entities -->
+    <script type="text/javascript" src="scripts/entities/grass.js"></script>
+    <script type="text/javascript" src="scripts/entities/grassRow.js"></script>
+    <script type="text/javascript" src="scripts/entities/windBurst.js"></script>
+    <!-- managers -->
+    <script type="text/javascript" src="scripts/managers/backgroundManager.js"></script>
+    <script type="text/javascript" src="scripts/managers/windManager.js"></script>
+    <!-- main -->
+    <script type="text/javascript" src="scripts/main.js"></script>
+  </body>
+</html>
